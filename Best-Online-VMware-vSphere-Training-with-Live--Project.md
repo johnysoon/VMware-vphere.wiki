@@ -4,8 +4,7 @@ Virtualization has been around since the 1970's, it was not until the point that
 
 VMware ESXi server has seen many changes throughout the years and the most recent variants incorporates bolster for the accompanying, I will be going into substantially more profundity with the beneath points. 
 
-* High Availability (bunching) 
-
+* High Availability 
 * VMotion 
 
 * Adaptation to non-critical failure 
